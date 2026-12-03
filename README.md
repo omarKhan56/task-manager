@@ -75,7 +75,7 @@ Open http://localhost:3000 and log in.
 
 | Username   | Password    |
 | ---------- | ----------- |
-| `testuser` | `Test@1234` |
+| `Rohit` | `Rohit@123` |
 
 
 
