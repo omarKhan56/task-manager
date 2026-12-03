@@ -76,10 +76,9 @@ Open http://localhost:3000 and log in.
 | Username   | Password    |
 | ---------- | ----------- |
 | `testuser` | `Test@1234` |
-| `priya`    | `Priya@1234` |
 
-`testuser` is seeded with a few sample tasks. `priya` starts empty - handy for
-checking that one user cannot see the other's tasks.
+
+
 
 ---
 
