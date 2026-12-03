@@ -123,7 +123,7 @@ Quick check with curl:
 # login
 curl -X POST http://localhost:8000/api/auth/login/ \
   -H "Content-Type: application/json" \
-  -d '{"username":"testuser","password":"Test@1234"}'
+  -d '{"username":"Rohit","password":"Rohit@123"}'
 
 # list tasks
 curl http://localhost:8000/api/tasks/ -H "Authorization: Bearer <token>"
