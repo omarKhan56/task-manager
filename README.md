@@ -202,17 +202,6 @@ frontend/
 
 ---
 
-## Screenshots
-
-### Login
-
-![Login page](screenshots/login.png)
-
-### Dashboard
-
-![Task dashboard](screenshots/dashboard.png)
-
----
 
 ## Notes and known limitations
 
