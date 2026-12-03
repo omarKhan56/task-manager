@@ -1,0 +1,9 @@
+# Django 5.2 is the first release that supports Python 3.13 and 3.14.
+Django==5.2.19
+djangorestframework==3.18.3
+django-cors-headers==4.9.0
+mongoengine==0.29.1
+# Pinned on purpose: mongoengine breaks against some newer pymongo releases.
+pymongo==4.20.2
+PyJWT==2.10.1
+python-dotenv==1.0.1
