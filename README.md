@@ -1,10 +1,22 @@
-# Task Manager
+<img width="1028" height="838" alt="Screenshot 2026-12-03 053125" src="https://github.com/user-attachments/assets/9da43cf3-7e76-4ad7-bda5-7e9e051dbb4b" />
+
+
+
+
+
+
+
+<img width="625" height="750" alt="Screenshot 2026-12-03 053137" src="https://github.com/user-attachments/assets/5537ff08-91fb-410d-a672-bb5aaca4d692" />
+
+
+
+
 
 A small full-stack task management app built for the Web Development Intern assessment.
 
 - **Frontend:** Next.js (App Router, plain CSS)
 - **Backend:** Django + Django REST Framework
-- **Database:** MongoDB (via mongoengine)
+- **Database:** MongoDB 
 - **Auth:** JWT tokens, with rate limiting on the login endpoint
 
 Users log in, see only their own tasks, and can add, edit, delete, and mark tasks
